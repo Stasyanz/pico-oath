@@ -1,0 +1,12 @@
+[project]
+name = "pico-oath"
+version = "0.1.0"
+description = "OATH TOTP/HOTP manager for PicoKeys FIDO devices"
+authors = [{name = "Stasyanz"}]
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["pyscard>=2.0.0"]
+
+[project.scripts]
+pico-oath = "pico_oath:main"
